@@ -1,0 +1,11 @@
+# LTspice generated files
+*.raw
+*.log
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
