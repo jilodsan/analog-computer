@@ -16,6 +16,12 @@ Our system implements five mathematical operations using operational amplifiers 
 
 The project involved circuit design, LTspice simulation, PCB development, hardware implementation, testing, and enclosure design.
 
+### Final Prototype
+
+![Completed Analog Computer](images/final_product.jpeg)
+
+*Completed Analog Computer developed by Team Tronic Titans.*
+
 ## Mathematical Operations
 
 | Operation | Circuit Implementation | Ideal Relationship |
@@ -39,6 +45,18 @@ The output relationships assume appropriate circuit configurations, component va
 | Custom PCB | Integration of the analog computing circuits |
 | Connectors and Controls | Input/output selection and circuit adjustment |
 
+### Circuit Schematics
+
+The complete circuit design integrates the mathematical operation blocks, signal selection, and supporting circuitry.
+
+**Schematic View 1**
+
+![Analog Computer Circuit Schematic 1](images/schematic_view_1.png)
+
+**Schematic View 2**
+
+![Analog Computer Circuit Schematic 2](images/schematic_view_2.png)
+
 ## Tools and Technologies
 
 - **LTspice** – Circuit simulation and waveform analysis
@@ -58,6 +76,16 @@ The following simulation source files are currently available in this repository
 | Subtractor | Differential amplifier | [View](simulations/subtractor/) |
 | Multiplier | BJT-based Gilbert-cell multiplier | [View](simulations/multiplier/) |
 
+### Gilbert-Cell Multiplier
+
+The transistor-based Gilbert-cell circuit implements analog multiplication.
+
+![Gilbert-Cell Multiplier Schematic](images/gilbert_cell_schematic.png)
+
+The multiplier produces an output approximately proportional to the product of two input signals within its intended operating range.
+
+[View LTspice Multiplier Simulation](simulations/multiplier/)
+
 The differentiator and integrator were also simulated and tested as part of the completed project. Their source files can be added to this repository later.
 
 ## PCB Design
@@ -71,6 +99,14 @@ The PCB includes:
 - Power supply connections
 - Gain and signal-selection circuitry
 - Supporting passive components
+
+### PCB Layout
+
+![Analog Computer PCB Layout](images/pcb_layout.png)
+
+### PCB 3D View
+
+![Analog Computer PCB 3D Model](images/pcb_3d_view.png)
 
 The completed PCB was assembled and tested as part of the final hardware implementation.
 
@@ -124,6 +160,10 @@ This project strengthened my experience in analog circuit simulation, PCB design
 - Thilishaan Muthukumar
 - Thushanthan P.
 - Vanujan Pilendrakumar
+
+### Team Tronic Titans
+
+![Team Tronic Titans](images/team_members.jpg)
 
 This project was completed collaboratively as part of the EN2091 Laboratory Practice and Projects module.
 
